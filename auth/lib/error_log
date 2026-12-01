@@ -1,0 +1,4 @@
+[03-Sep-2025 04:47:51 UTC] PHP Warning:  session_start(): Cannot start session when headers already sent in /home/chuimeip/public_html/auth/lib/pay.php on line 5
+[03-Sep-2025 04:47:51 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/chuimeip/public_html/auth/lib/pay.php:1) in /home/chuimeip/public_html/auth/lib/pay.php on line 19
+[03-Sep-2025 04:47:51 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/chuimeip/public_html/auth/lib/pay.php:1) in /home/chuimeip/public_html/auth/lib/pay.php on line 20
+[03-Sep-2025 04:47:51 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/chuimeip/public_html/auth/lib/pay.php:1) in /home/chuimeip/public_html/auth/lib/pay.php on line 67
